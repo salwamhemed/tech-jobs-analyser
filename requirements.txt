@@ -2,3 +2,4 @@ requests
 pandas
 langdetect
 pydantic
+google-cloud-bigquery
